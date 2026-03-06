@@ -1,0 +1,10 @@
+../Core/Src/hand_protocol.c:7:6:HandProtocol_Init	16	static
+../Core/Src/hand_protocol.c:14:9:HandProtocol_CalculateChecksum	24	static
+../Core/Src/hand_protocol.c:23:6:HandProtocol_BuildFrame	32	static
+../Core/Src/hand_protocol.c:45:6:HandProtocol_SetPosition	16	static
+../Core/Src/hand_protocol.c:50:6:HandProtocol_SetVelocityLimit	16	static
+../Core/Src/hand_protocol.c:55:6:HandProtocol_SetTorqueLimit	16	static
+../Core/Src/hand_protocol.c:60:6:HandProtocol_SetCurrentLimit	16	static
+../Core/Src/hand_protocol.c:65:6:HandProtocol_GetStatus	16	static
+../Core/Src/hand_protocol.c:70:9:HandProtocol_ParseParamResponse	24	static
+../Core/Src/hand_protocol.c:94:9:HandProtocol_ParseStatusResponse	32	static
